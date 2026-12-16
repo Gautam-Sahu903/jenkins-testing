@@ -7,7 +7,7 @@ app.get("/",(req,res)=>{
     res.send("Hello this is my first web server.....")
 })
 
-app.get("/",(req,res)=>{
+app.get("/api",(req,res)=>{
     res.send("Hello this is my first web server 2.")
 })
 
